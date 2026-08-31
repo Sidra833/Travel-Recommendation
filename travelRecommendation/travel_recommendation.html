@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WanderWorld Travel</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            🌍 WanderWorld
+        </div>
+
+        <div class="nav-links">
+            <a href="travel_recommendation.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search beach, temple, country..."
+            >
+
+            <button onclick="searchRecommendations()">Search</button>
+            <button onclick="clearResults()">Reset</button>
+        </div>
+
+    </nav>
+
+
+    <!-- Home Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Explore The World</h1>
+
+            <p>
+                Discover beautiful beaches, amazing temples and
+                fascinating countries with WanderWorld.
+            </p>
+
+            <p>
+                Search for your next travel destination and
+                explore new places around the world.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Recommendation Results -->
+    <section class="recommendation-section">
+
+        <h2>Travel Recommendations</h2>
+
+        <div id="results" class="results-grid">
+            <!-- JavaScript recommendations will appear here -->
+        </div>
+
+    </section>
+
+
+    <script src="travel_recommendation.js"></script>
+
+</body>
+
+</html>
